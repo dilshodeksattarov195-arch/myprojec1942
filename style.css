@@ -1,0 +1,8 @@
+body { background: #737e6b; margin: 0; font-family: sans-serif; }
+.cloud-dashboard { padding: 28px; display: flex; }
+.block-invoice-0 { color: #3f0d2f; font-size: 12px; margin-bottom: 5px; }
+.block-auth-1 { color: #c35a24; font-size: 21px; margin-bottom: 5px; }
+.block-product-2 { color: #ef263f; font-size: 13px; margin-bottom: 5px; }
+.block-uploader-3 { color: #b4457b; font-size: 15px; margin-bottom: 5px; }
+.block-sms-4 { color: #c558d3; font-size: 21px; margin-bottom: 5px; }
+.block-payment-5 { color: #b5cbca; font-size: 19px; margin-bottom: 5px; }
